@@ -77,7 +77,7 @@ export default function HotelApp() {
   return (
     <main>
       <section className="relative flex h-[340px] items-end overflow-hidden md:h-[440px]">
-        <Image src="/images/pantai-senja.webp" alt="" fill priority fetchPriority="high" sizes="100vw" className="object-cover" />
+        <Image src="/images/pantai-senja.webp" alt="" fill priority fetchPriority="high" sizes="100vw" className="object-cover object-[58%_50%] md:object-center" />
         <div className="absolute inset-0 bg-gradient-to-b from-teal-950/60 via-teal-950/30 to-[#f6f5f1]" aria-hidden="true" />
         <div className="relative mx-auto w-full max-w-5xl px-6 pb-16">
           <p className="font-display text-sm uppercase tracking-[0.3em] text-white">{hotel.lokasi}</p>

@@ -4,7 +4,7 @@ Penginapan kecil (fiktif) di pesisir timur Lombok. Paradigma **rentang tanggal**
 
 **Demo live:** https://reservasi-hotel.pintuweb.id
 
-![Tangkapan layar](public/og.jpg)
+![Tanjung Lengkung — pesan kamar di ujung teluk](public/og.jpg)
 
 > Purwarupa desain. Nama usaha, data, dan harga fiktif. Tidak ada pembayaran dan tidak ada yang dikirim ke server: pemesanan disimpan di `localStorage` peramban. Tanggal dan jam dihitung dalam WIB di peramban; keterisian contoh dibuat stabil per tanggal.
 
@@ -30,17 +30,10 @@ Penginapan kecil (fiktif) di pesisir timur Lombok. Paradigma **rentang tanggal**
 
 ## Kredit foto
 
-Semua foto berlisensi CC0 (domain publik), dikonversi ke WebP.
-
-| Berkas | Fotografer | Sumber | Lisensi |
-| --- | --- | --- | --- |
-| `kamar-hangat.webp` | — | [rawpixel](https://www.rawpixel.com/image/5917601/image-public-domain-wood-house) | CC0 |
-| `kamar-kota.webp` | — | [rawpixel](https://www.rawpixel.com/image/5920688/photo-image-public-domain-house-home) | CC0 |
-| `pantai-senja.webp` | Joe deSousa | [StockSnap](https://stocksnap.io/photo/tropical-beach-I6WYGD7TNZ) | CC0 |
-| `ruang-teras-kayu.webp` | Joshua Ness | [StockSnap](https://stocksnap.io/photo/house-home-CLD6T4J9VZ) | CC0 |
-| `teras-kolam.webp` | Matt Bango | [StockSnap](https://stocksnap.io/photo/modern-house-UIU7D31EDY) | CC0 |
-| `teras-tropis.webp` | World Travel Adventures | [StockSnap](https://stocksnap.io/photo/furniture-patio-KOIAWLY3SU) | CC0 |
-| `villa-modern.webp` | — | [rawpixel](https://www.rawpixel.com/image/5907779/photo-image-public-domain-free-cc0) | CC0 |
+Sepuluh foto CC0/domain publik (WordPress Photo Directory dan Wikimedia Commons), dipotong 4:3 dan diseragamkan
+nadanya. Rincian berkas, tempat tampil, pembuat, tautan sumber, dan lisensi ada di
+[public/images/SUMBER.md](public/images/SUMBER.md). Gambar disajikan statis dari `public/_img/` (tanpa Image
+Optimization Vercel); setelah mengganti foto jalankan `node scripts/static-images.mjs . --dirs public/images`.
 
 ## Menjalankan secara lokal
 

@@ -43,13 +43,14 @@ export default async function KamarPage({ params }) {
         </div>
       </div>
 
-      <div className="mt-8 grid gap-3 md:grid-cols-[2fr_1fr]">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-          <Image src={r.photos[0]} alt={`${r.name}, foto utama`} fill priority sizes="(max-width:768px) 100vw, 640px" className="object-cover" />
-        </div>
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl md:aspect-auto">
-          <Image src={r.photos[1]} alt={`${r.name}, foto kedua`} fill sizes="(max-width:768px) 100vw, 320px" className="object-cover" />
-        </div>
+      {/* Galeri: foto utama + dua foto pendukung. Ponsel: dua foto pendukung berdampingan di bawah foto utama. */}
+      <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-[2fr_1fr] md:grid-rows-2">
+        {r.photos.map((src, i) => (
+          <figure key={src} className={`relative m-0 overflow-hidden rounded-2xl ${i === 0 ? 'col-span-2 aspect-4/3 md:col-span-1 md:row-span-2' : 'aspect-4/3 md:aspect-auto'}`}>
+            <Image src={src} alt={r.fotoAlt[i]} fill priority={i === 0} fetchPriority={i === 0 ? 'high' : undefined} sizes={i === 0 ? '(max-width:768px) 100vw, 640px' : '(max-width:768px) 50vw, 320px'} className="object-cover" />
+            {r.fotoKet[i] && <figcaption className="absolute bottom-2 left-2 max-w-[calc(100%-1rem)] truncate rounded-full bg-white/90 px-2.5 py-1 text-xs font-medium text-teal-950 sm:bottom-3 sm:left-3">{r.fotoKet[i]}</figcaption>}
+          </figure>
+        ))}
       </div>
 
       <div className="mt-10 grid gap-10 md:grid-cols-[1.4fr_1fr]">

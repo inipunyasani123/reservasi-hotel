@@ -212,7 +212,7 @@ function SearchField({ icon: Icon, label, htmlFor, children }) {
     <div className="flex flex-1 items-center gap-3 px-2">
       <Icon size={18} className="shrink-0 text-teal-800" aria-hidden="true" />
       <div className="min-w-0 flex-1">
-        {htmlFor ? <label htmlFor={htmlFor} className="block text-[11px] font-semibold uppercase tracking-wide text-stone-600">{label}</label> : <span className="block text-[11px] font-semibold uppercase tracking-wide text-stone-600">{label}</span>}
+        {htmlFor ? <label htmlFor={htmlFor} className="block text-xs font-semibold uppercase tracking-wide text-stone-600">{label}</label> : <span className="block text-xs font-semibold uppercase tracking-wide text-stone-600">{label}</span>}
         <div className="mt-0.5">{children}</div>
       </div>
     </div>

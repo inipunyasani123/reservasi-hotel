@@ -80,7 +80,7 @@ export default async function KamarPage({ params }) {
           <li key={x.id}>
             <Link href={`/kamar/${x.id}`} className="flex gap-4 rounded-2xl border border-stone-200 bg-white p-3 transition hover:border-teal-700">
               <span className="relative h-20 w-28 shrink-0 overflow-hidden rounded-xl"><Image src={x.photos[0]} alt="" fill sizes="112px" className="object-cover" /></span>
-              <span><span className="block font-display text-lg font-bold text-teal-950">{x.name}</span><span className="text-sm text-stone-700">{x.capacity} orang · {rupiah(x.price)}/malam</span></span>
+              <span><span className="block font-display text-lg font-bold text-teal-950">{x.name}</span><span className="text-sm text-stone-700">{`${x.capacity} orang · ${rupiah(x.price)}/malam`}</span></span>
             </Link>
           </li>
         ))}
